@@ -1,2 +1,2 @@
-# AgeJoy--privacy-policy-
+# AgeJoy- privacy-policy-
 Privacy policy for agejoy 
